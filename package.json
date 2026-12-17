@@ -1,0 +1,34 @@
+{
+    "name": "windy-plugin-fp-route",
+    "version": "1.0.0",
+    "description": "Windy plugin: shows a Flight Planner (SimBrief) flight plan on Windy with named fixes, planned altitudes and the weather layer at the aircraft level.",
+    "main": "dist/plugin.min.js",
+    "type": "module",
+    "scripts": {
+        "build": "rm -rf dist && mkdir dist && SERVE=false rollup -c && cp package.json dist/",
+        "build:win": "rmdir /s /q dist && mkdir dist && set SERVE=false && rollup -c && copy package.json dist\\",
+        "start": "rollup -w -c",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/airmaximus/windy-plugin-fp-route.git"
+    },
+    "keywords": [
+        "windy",
+        "windy-plugin",
+        "aviation",
+        "flight-plan",
+        "simbrief",
+        "flight-simulator"
+    ],
+    "author": "Air Maximus",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/airmaximus/windy-plugin-fp-route/issues"
+    },
+    "homepage": "https://github.com/airmaximus/windy-plugin-fp-route",
+    "dependencies": {
+        "@windycom/plugin-devtools": "^3.0.3"
+    }
+}
